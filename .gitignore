@@ -1,0 +1,10 @@
+# Build output
+build/
+*.exe
+*.obj
+*.o
+native
+
+# Local secrets, never commit a ThingSpeak write key
+.env
+secrets.h
