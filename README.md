@@ -111,7 +111,7 @@ cl /std:c++17 /EHsc /utf-8 tests\native.cpp /Fe:native.exe && native.exe
 
 ## Team
 
-- **Marawan Mohammed Mahmoud**: circuit, ESP32 logic, door timing, cooling, MQTT commands, ThingSpeak integration
+- **Marwan Saleh**: circuit, ESP32 logic, door timing, cooling, MQTT commands, ThingSpeak integration
 - **Zeyad Mohamed Fathy**: aggregation and dashboard analysis
 
 Built for CSE382 (IoT), Faculty of Engineering, MSA University, Fall 2026. Full details are in the [project report](docs/project-report.pdf).
